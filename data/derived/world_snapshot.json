@@ -1,12 +1,20 @@
 {
-  "generated_at": "2026-12-19T23:18:55.220238+00:00",
+  "generated_at": "2026-12-20T02:11:16.107749+00:00",
   "feeds": {
     "earthquakes": {
       "name": "Earthquakes",
       "category": "geophysical",
       "status": "ok",
-      "count": 66,
+      "count": 76,
       "latest": [
+        {
+          "mag": 5.8,
+          "lat": -60.9289,
+          "lon": -23.2279,
+          "depth": 10.0,
+          "place": "South Sandwich Islands region",
+          "time": "2026-12-20T01:00:18.662Z"
+        },
         {
           "mag": 5.8,
           "lat": 38.91,
@@ -48,12 +56,12 @@
           "time": "2026-12-19T14:43:33.467Z"
         },
         {
-          "mag": 4.9,
-          "lat": 34.9484,
-          "lon": 69.0005,
+          "mag": 4.8,
+          "lat": 19.8674,
+          "lon": -76.6138,
           "depth": 10.0,
-          "place": "17 km WSW of Charikar, Afghanistan",
-          "time": "2026-12-18T23:21:32.707Z"
+          "place": "43 km S of Guisa, Cuba",
+          "time": "2026-12-20T00:32:44.682Z"
         },
         {
           "mag": 4.7,
@@ -129,6 +137,14 @@
         },
         {
           "mag": 4.4,
+          "lat": 40.8317,
+          "lon": 142.6349,
+          "depth": 53.072,
+          "place": "102 km NE of Kuji, Japan",
+          "time": "2026-12-19T21:31:19.253Z"
+        },
+        {
+          "mag": 4.4,
           "lat": 51.6404,
           "lon": 176.6493,
           "depth": 10.0,
@@ -184,32 +200,22 @@
           "time": "2026-12-19T03:19:35.946Z"
         },
         {
-          "mag": 3.82,
-          "lat": 35.840831756592,
-          "lon": -120.39150238037,
-          "depth": 6.2600002288818,
-          "place": "7 km SSE of Parkfield, CA",
-          "time": "2026-12-19T16:23:17.540Z"
-        },
-        {
-          "mag": 3.7,
-          "lat": 18.0128,
-          "lon": -66.7703,
-          "depth": 12.0,
-          "place": "0 km SSW of Magas Arriba, Puerto Rico",
-          "time": "2026-12-19T21:39:26.940Z"
-        },
-        {
-          "mag": 3.6,
-          "lat": 50.195,
-          "lon": 177.321,
-          "depth": 5.0,
-          "place": "Rat Islands, Aleutian Islands, Alaska",
-          "time": "2026-12-19T03:40:34.238Z"
+          "mag": 3.9,
+          "lat": 51.64,
+          "lon": 179.195,
+          "depth": 91.6,
+          "place": "289 km W of Adak, Alaska",
+          "time": "2026-12-19T20:05:30.306Z"
         }
       ],
       "max_mag": 5.8,
       "sparkline": [
+        59,
+        19,
+        68,
+        5,
+        16,
+        65,
         0,
         49,
         14,
@@ -253,75 +259,68 @@
         59,
         8,
         8,
-        3,
-        5,
-        10,
-        11,
-        16,
-        78,
-        0
+        3
       ],
       "dream": {
-        "D": 0.6823,
-        "lambda_q": 0.61,
-        "r2": 0.855,
+        "D": 0.6168,
+        "lambda_q": 0.48,
+        "r2": 0.8615,
         "regime": "NATURAL",
-        "verdict": "S2_LOSES",
-        "delta_aicc": 2.0,
+        "verdict": "S2_TIES",
+        "delta_aicc": 1.31,
         "best_alt": "EXP",
         "model_aicc": {
-          "S2": -64.7,
-          "EXP": -66.7,
-          "POWER": -62.8
+          "S2": -82.8,
+          "EXP": -84.1,
+          "POWER": -80.7
         },
         "retention_curve": [
           1.0,
-          0.1601,
-          0.3143,
-          0.0549,
-          -0.0855,
-          0.0374,
-          -0.1419,
-          -0.1231,
-          -0.0885,
-          0.0416,
-          -0.1263,
-          0.0815,
-          -0.1667,
-          -0.0033,
-          0.0754,
-          0.0054
+          0.1298,
+          0.2787,
+          0.0808,
+          -0.1302,
+          0.0214,
+          -0.066,
+          -0.09,
+          -0.0215,
+          -0.0046,
+          -0.0866,
+          0.1157,
+          -0.1216,
+          -0.0932,
+          0.007,
+          -0.1696,
+          0.0301,
+          -0.0767,
+          -0.0249
         ],
         "fit_curve": [
-          0.9999,
-          0.5345,
-          0.3659,
-          0.2656,
-          0.1992,
-          0.1528,
-          0.1191,
-          0.0941,
-          0.0751,
-          0.0605,
-          0.049,
-          0.0401,
-          0.0329,
-          0.0272,
-          0.0225,
-          0.0188,
-          0.0157,
-          0.0132,
-          0.0111,
-          0.0094,
-          0.0079,
-          0.0067,
-          0.0057,
-          0.0049,
-          0.0042,
-          0.0036,
-          0.0031,
-          0.0026,
-          0.0023,
+          0.9997,
+          0.4269,
+          0.271,
+          0.1871,
+          0.1351,
+          0.1005,
+          0.0765,
+          0.0592,
+          0.0464,
+          0.0368,
+          0.0295,
+          0.0239,
+          0.0194,
+          0.0159,
+          0.0131,
+          0.0109,
+          0.009,
+          0.0075,
+          0.0063,
+          0.0053,
+          0.0045,
+          0.0038,
+          0.0033,
+          0.0028,
+          0.0024,
           0.002,
           0.0017,
           0.0015,
@@ -342,21 +341,24 @@
           0.0002,
           0.0002,
           0.0002,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
           0.0001
         ],
-        "n_points": 16,
-        "model_note": "S2 loses to EXP (delta=2.0)"
+        "n_points": 19,
+        "model_note": "S2 ties EXP (delta=1.3)"
       }
     },
     "space_weather": {
       "name": "Space Weather (Kp)",
       "category": "space",
       "status": "ok",
-      "current": 2.0,
+      "current": 1.33,
       "unit": "Kp",
-      "count": 63,
+      "count": 56,
       "sparkline": [
-        10,
         10,
         50,
         70,
@@ -405,92 +407,92 @@
         70,
         10,
         20,
-        50
+        50,
+        30
       ],
       "dream": {
-        "D": 1.2299,
-        "lambda_q": 3.76,
-        "r2": 0.8766,
+        "D": 1.1563,
+        "lambda_q": 4.37,
+        "r2": 0.9177,
         "regime": "EXTRACTION",
         "verdict": "S2_LOSES",
-        "delta_aicc": 2.57,
+        "delta_aicc": 2.87,
         "best_alt": "EXP",
         "model_aicc": {
-          "S2": -55.7,
-          "EXP": -58.3,
-          "POWER": -36.7
+          "S2": -59.4,
+          "EXP": -62.3,
+          "POWER": -36.9
         },
         "retention_curve": [
           1.0,
-          0.6135,
-          0.5525,
-          0.4162,
-          0.3888,
-          0.3,
-          0.2534,
-          0.0991,
-          0.0884,
-          0.0173,
-          -0.0032,
-          -0.1908,
-          -0.0953,
-          -0.2633,
-          -0.1624
+          0.6209,
+          0.632,
+          0.5078,
+          0.4327,
+          0.2966,
+          0.2679,
+          0.1209,
+          0.1607,
+          0.122,
+          0.1193,
+          -0.0638,
+          0.0335,
+          -0.2087
         ],
         "fit_curve": [
           1.0,
-          0.9588,
-          0.9061,
-          0.8501,
-          0.7935,
-          0.7376,
-          0.6832,
-          0.631,
-          0.5812,
-          0.5341,
-          0.4897,
-          0.4481,
-          0.4092,
-          0.3731,
-          0.3396,
-          0.3086,
-          0.2801,
-          0.2538,
-          0.2297,
-          0.2076,
-          0.1874,
-          0.1689,
-          0.1521,
-          0.1369,
-          0.123,
-          0.1104,
-          0.099,
-          0.0887,
-          0.0794,
-          0.071,
-          0.0635,
-          0.0566,
-          0.0505,
-          0.045,
-          0.0401,
-          0.0357,
-          0.0317,
-          0.0282,
-          0.025,
-          0.0222,
-          0.0197,
-          0.0174,
-          0.0154,
-          0.0137,
-          0.0121,
-          0.0107,
-          0.0094,
-          0.0083,
-          0.0073,
-          0.0065
+          0.9616,
+          0.9164,
+          0.8698,
+          0.8232,
+          0.7774,
+          0.7328,
+          0.6897,
+          0.6482,
+          0.6085,
+          0.5705,
+          0.5344,
+          0.5001,
+          0.4676,
+          0.4369,
+          0.4079,
+          0.3805,
+          0.3547,
+          0.3304,
+          0.3077,
+          0.2863,
+          0.2662,
+          0.2475,
+          0.2299,
+          0.2135,
+          0.1981,
+          0.1838,
+          0.1704,
+          0.1579,
+          0.1463,
+          0.1355,
+          0.1254,
+          0.116,
+          0.1073,
+          0.0992,
+          0.0917,
+          0.0847,
+          0.0783,
+          0.0723,
+          0.0667,
+          0.0616,
+          0.0568,
+          0.0524,
+          0.0483,
+          0.0445,
+          0.041,
+          0.0377,
+          0.0348,
+          0.032,
+          0.0294
         ],
-        "n_points": 15,
-        "model_note": "S2 loses to EXP (delta=2.6)"
+        "n_points": 14,
+        "model_note": "S2 loses to EXP (delta=2.9)"
       }
     },
     "solar_flux": {
@@ -2712,188 +2714,188 @@
       "name": "Flights",
       "category": "aviation",
       "status": "ok",
-      "count": 9476,
+      "count": 7545,
       "bands": {
-        "N Hemisphere": 8091,
-        "S Hemisphere": 466,
-        "Tropics": 863
+        "N Hemisphere": 5980,
+        "S Hemisphere": 472,
+        "Tropics": 1035
       },
       "top_origins": [
         [
           "United States",
-          5758
-        ],
-        [
-          "Canada",
-          411
-        ],
-        [
-          "Australia",
-          303
-        ],
-        [
-          "Japan",
-          222
-        ],
-        [
-          "United Kingdom",
-          196
+          4125
         ],
         [
           "China",
-          185
+          381
         ],
         [
-          "Ireland",
-          174
+          "Canada",
+          371
         ],
         [
-          "Brazil",
-          144
+          "Australia",
+          312
+        ],
+        [
+          "India",
+          217
+        ],
+        [
+          "Japan",
+          202
+        ],
+        [
+          "Turkey",
+          147
+        ],
+        [
+          "Republic of Korea",
+          136
         ],
         [
           "United Arab Emirates",
-          143
+          134
         ],
         [
           "Mexico",
-          141
+          102
         ]
       ],
       "sparkline": [
-        1,
-        79,
-        97,
-        76,
-        10,
-        100,
-        53,
-        44,
-        86,
-        15,
-        8,
-        92,
-        95,
-        76,
-        2,
-        100,
-        95,
-        73,
-        47,
-        55,
-        95,
-        6,
-        6,
+        63,
+        61,
         81,
-        95,
-        7,
-        97,
-        12,
-        35,
-        7,
-        75,
-        31,
-        97,
-        25,
-        74,
-        14,
-        95,
-        81,
-        87,
-        11,
-        12,
-        31,
-        60,
-        97,
-        79,
-        14,
-        89,
-        2,
         4,
-        0
+        84,
+        81,
+        10,
+        60,
+        81,
+        53,
+        69,
+        6,
+        8,
+        4,
+        93,
+        100,
+        14,
+        63,
+        63,
+        79,
+        39,
+        48,
+        72,
+        88,
+        84,
+        28,
+        44,
+        91,
+        67,
+        9,
+        81,
+        6,
+        74,
+        86,
+        26,
+        74,
+        81,
+        74,
+        41,
+        3,
+        81,
+        84,
+        19,
+        65,
+        77,
+        0,
+        42,
+        21,
+        36,
+        84
       ],
       "dream": {
-        "D": 2.2377,
-        "lambda_q": 0.17,
-        "r2": 0.9868,
-        "regime": "EXTRACTION",
+        "D": 0.2052,
+        "lambda_q": 0.0,
+        "r2": 0.984,
+        "regime": "NATURAL",
         "verdict": "S2_LOSES",
-        "delta_aicc": 2.13,
-        "best_alt": "EXP",
+        "delta_aicc": 5.8,
+        "best_alt": "POWER",
         "model_aicc": {
-          "S2": -886.6,
-          "EXP": -888.7,
-          "POWER": -878.5
+          "S2": -867.8,
+          "EXP": -866.7,
+          "POWER": -873.6
         },
         "retention_curve": [
           1.0,
-          -0.0011,
-          0.0143,
-          0.0155,
-          -0.009,
-          0.0229,
-          -0.0123,
-          -0.0128,
-          0.0013,
-          -0.0014,
-          0.0141,
-          0.0114,
-          -0.0124,
-          0.001,
-          -0.0054,
-          -0.0208,
-          0.0085,
-          -0.0338,
-          -0.002,
-          -0.0114,
-          0.0006,
+          0.0159,
+          0.0061,
+          0.0221,
+          -0.0079,
+          -0.0067,
+          -0.0012,
+          0.0036,
+          0.0137,
+          0.0182,
+          0.0132,
+          -0.0134,
+          -0.0066,
           0.0009,
-          -0.0009,
-          -0.0139,
-          -0.0291,
-          -0.0129,
-          0.0235,
-          -0.0183,
-          -0.0013,
-          -0.0056
+          0.0042,
+          -0.0121,
+          -0.0062,
+          0.001,
+          0.0028,
+          0.0095,
+          0.0025,
+          0.0279,
+          0.0158,
+          0.0107,
+          -0.0193,
+          0.0024,
+          -0.0017,
+          0.0171,
+          0.0008,
+          -0.0065
         ],
         "fit_curve": [
-          1.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
+          0.7848,
+          0.0085,
+          0.0041,
+          0.0026,
+          0.0018,
+          0.0013,
+          0.001,
+          0.0008,
+          0.0007,
+          0.0006,
+          0.0005,
+          0.0004,
+          0.0004,
+          0.0003,
+          0.0003,
+          0.0002,
+          0.0002,
+          0.0002,
+          0.0002,
+          0.0002,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
           0.0,
           0.0,
           0.0,
@@ -2910,7 +2912,7 @@
           0.0
         ],
         "n_points": 100,
-        "model_note": "S2 loses to EXP (delta=2.1)"
+        "model_note": "S2 loses to POWER (delta=5.8)"
       }
     },
     "news": {
@@ -2962,7 +2964,7 @@
           "source": "BBC"
         },
         {
-          "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
           "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
           "date": "Sat, 19 Dec 2026 20:38:17 GMT",
           "source": "BBC"
@@ -2980,63 +2982,63 @@
           "source": "BBC"
         },
         {
-          "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-          "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-          "date": "Sat, 19 Dec 2026 22:11:36 +0000",
+          "title": "13 year old Iranian girl invades pitch to hug favourite player",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 01:41:09 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-          "date": "Sat, 19 Dec 2026 22:00:39 +0000",
+          "title": "Why are US servicemen leaving the military?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 01:12:41 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Police fire tear gas as anti-government protests sweep France",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-          "date": "Sat, 19 Dec 2026 21:53:46 +0000",
+          "title": "Iraqi militias protest government disarmament order",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 01:00:05 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Three survivors rescued after US boat strike in Pacific",
-          "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-          "date": "Sat, 19 Dec 2026 21:10:29 +0000",
+          "title": "Jordan to execute three men for deadly church attack, state media say",
+          "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 00:54:42 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-          "date": "Sat, 19 Dec 2026 20:56:48 +0000",
+          "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 00:05:33 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Israel imposes sweeping movement restrictions across West Bank",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-          "date": "Sat, 19 Dec 2026 20:52:16 +0000",
+          "title": "Anti-govt protests erupt in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 00:04:24 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-          "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-          "date": "Sat, 19 Dec 2026 20:24:59 +0000",
+          "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 00:00:26 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-          "date": "Sat, 19 Dec 2026 20:02:06 +0000",
+          "title": "Why has Nigeria’s national power grid crashed again?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+          "date": "Sat, 19 Dec 2026 23:48:26 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Spotify Wrapped: How much does it know about you?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-          "date": "Sat, 19 Dec 2026 20:00:48 +0000",
+          "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+          "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+          "date": "Sat, 19 Dec 2026 23:46:30 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-          "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-          "date": "Sat, 19 Dec 2026 19:53:00 +0000",
+          "title": "Iran claims the US is arming dissidents. Is it true?",
+          "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+          "date": "Sat, 19 Dec 2026 23:44:32 +0000",
           "source": "Al Jazeera"
         }
       ]
@@ -3048,9 +3050,9 @@
       "cities": [
         {
           "city": "New York",
-          "temp": 2,
-          "wind": 6,
-          "humidity": 49,
+          "temp": 0,
+          "wind": 9,
+          "humidity": 47,
           "precip": 0.0,
           "lat": 40.71,
           "lon": -74.01
@@ -3059,43 +3061,43 @@
           "city": "London",
           "temp": 9,
           "wind": 6,
-          "humidity": 93,
-          "precip": 0.2,
+          "humidity": 97,
+          "precip": 0.1,
           "lat": 51.51,
           "lon": -0.13
         },
         {
           "city": "Tokyo",
-          "temp": 5,
-          "wind": 6,
-          "humidity": 86,
-          "precip": 0.13,
+          "temp": 3,
+          "wind": 7,
+          "humidity": 92,
+          "precip": 0.33,
           "lat": 35.68,
           "lon": 139.69
         },
         {
           "city": "Moscow",
           "temp": 0,
-          "wind": 9,
+          "wind": 8,
           "humidity": 96,
-          "precip": 0.1,
+          "precip": 0.03,
           "lat": 55.76,
           "lon": 37.62
         },
         {
           "city": "Beijing",
-          "temp": -10,
-          "wind": 2,
-          "humidity": 60,
+          "temp": -6,
+          "wind": 0,
+          "humidity": 49,
           "precip": 0.0,
           "lat": 39.9,
           "lon": 116.4
         },
         {
           "city": "Mumbai",
-          "temp": 23,
-          "wind": 5,
-          "humidity": 50,
+          "temp": 22,
+          "wind": 8,
+          "humidity": 53,
           "precip": 0.0,
           "lat": 19.08,
           "lon": 72.88
@@ -3103,26 +3105,26 @@
         {
           "city": "Sao Paulo",
           "temp": 22,
-          "wind": 10,
-          "humidity": 91,
+          "wind": 8,
+          "humidity": 90,
           "precip": 0.0,
           "lat": -23.55,
           "lon": -46.63
         },
         {
           "city": "Sydney",
-          "temp": 21,
-          "wind": 7,
-          "humidity": 68,
+          "temp": 23,
+          "wind": 12,
+          "humidity": 62,
           "precip": 0.0,
           "lat": -33.87,
           "lon": 151.21
         },
         {
           "city": "Cairo",
-          "temp": 10,
+          "temp": 8,
           "wind": 5,
-          "humidity": 78,
+          "humidity": 87,
           "precip": 0.0,
           "lat": 30.04,
           "lon": 31.24
@@ -3131,7 +3133,7 @@
           "city": "Lagos",
           "temp": 27,
           "wind": 4,
-          "humidity": 83,
+          "humidity": 81,
           "precip": 0.0,
           "lat": 6.52,
           "lon": 3.38
@@ -3139,26 +3141,26 @@
         {
           "city": "Dubai",
           "temp": 20,
-          "wind": 26,
-          "humidity": 59,
+          "wind": 24,
+          "humidity": 52,
           "precip": 0.0,
           "lat": 25.2,
           "lon": 55.27
         },
         {
           "city": "Singapore",
-          "temp": 24,
-          "wind": 3,
-          "humidity": 99,
-          "precip": 0.03,
+          "temp": 28,
+          "wind": 7,
+          "humidity": 84,
+          "precip": 0.0,
           "lat": 1.35,
           "lon": 103.82
         },
         {
           "city": "Berlin",
           "temp": 5,
-          "wind": 7,
-          "humidity": 86,
+          "wind": 8,
+          "humidity": 85,
           "precip": 0.0,
           "lat": 52.52,
           "lon": 13.4
@@ -3166,38 +3168,38 @@
         {
           "city": "Paris",
           "temp": 9,
-          "wind": 18,
-          "humidity": 77,
-          "precip": 0.0,
+          "wind": 19,
+          "humidity": 80,
+          "precip": 0.2,
           "lat": 48.85,
           "lon": 2.35
         },
         {
           "city": "Istanbul",
           "temp": 13,
-          "wind": 20,
-          "humidity": 72,
+          "wind": 17,
+          "humidity": 77,
           "precip": 0.0,
           "lat": 41.01,
           "lon": 28.98
         }
       ],
       "sparkline": [
-        32,
-        51,
-        41,
-        27,
+        18,
+        44,
+        26,
+        18,
         0,
-        89,
-        86,
-        84,
-        54,
-        100,
-        81,
-        92,
+        82,
+        82,
+        85,
         41,
-        51,
-        62
+        97,
+        76,
+        100,
+        32,
+        44,
+        56
       ],
       "dream": {
         "D": 1.4274,
@@ -3311,147 +3313,147 @@
       "count": 30,
       "edits": [
         {
-          "title": "Khaled",
-          "user": "Duckmather",
-          "time": "2026-12-19T23:19:02Z",
-          "size": 86
+          "title": "User:Doudhd1345/sandbox",
+          "user": "CSD U6 Bot",
+          "time": "2026-12-20T02:11:31Z",
+          "size": 49
         },
         {
-          "title": "KQEQ",
-          "user": "MouseBryan07",
-          "time": "2026-12-19T23:19:01Z",
-          "size": 2653
+          "title": "Draft:Ivan Idelson",
+          "user": "Bearcat",
+          "time": "2026-12-20T02:11:30Z",
+          "size": 1304
         },
         {
-          "title": "Lian Prefecture (Guangxi)",
-          "user": "ZackBot",
-          "time": "2026-12-19T23:19:00Z",
-          "size": 2601
+          "title": "User:Listfixer3000",
+          "user": "Listfixer3000",
+          "time": "2026-12-20T02:11:28Z",
+          "size": 9626
         },
         {
-          "title": "File:Christian Yelich during Milwaukee Brewers 2026 World Series victo",
-          "user": "SecretName101",
-          "time": "2026-12-19T23:19:00Z",
-          "size": 442
+          "title": "Kerala State Police Complaints Authority",
+          "user": "Royals369",
+          "time": "2026-12-20T02:11:28Z",
+          "size": 10711
         },
         {
-          "title": "User talk:Diya'a Ed-din",
-          "user": "NervousBot",
-          "time": "2026-12-19T23:19:00Z",
-          "size": 2037
+          "title": "User:WP 1.0 bot/Tables/Project/National militaries",
+          "user": "WP 1.0 bot",
+          "time": "2026-12-20T02:11:28Z",
+          "size": 3207
         },
         {
-          "title": "Geneviève Bujold",
-          "user": "~2026-65656-49",
-          "time": "2026-12-19T23:18:59Z",
-          "size": 34214
+          "title": "Brian Kelly (disambiguation)",
+          "user": "RMCD bot",
+          "time": "2026-12-20T02:11:27Z",
+          "size": 1776
         },
         {
-          "title": "Kollidam River",
-          "user": "UrielAcosta",
-          "time": "2026-12-19T23:18:59Z",
-          "size": 2962
+          "title": "Wikipedia:Version 1.0 Editorial Team/National militaries articles by q",
+          "user": "WP 1.0 bot",
+          "time": "2026-12-20T02:11:27Z",
+          "size": 9009
         },
         {
-          "title": "User talk:Input Zoom",
-          "user": "FireflyBot",
-          "time": "2026-12-19T23:18:58Z",
-          "size": 262371
+          "title": "Kawee Tanjararak",
+          "user": "Phraowin",
+          "time": "2026-12-20T02:11:26Z",
+          "size": 13582
         },
         {
-          "title": "Hua Prefecture (Guangdong)",
-          "user": "ZackBot",
-          "time": "2026-12-19T23:18:58Z",
-          "size": 2504
+          "title": "Eucalyptus baileyana",
+          "user": "Tom Radulovich",
+          "time": "2026-12-20T02:11:26Z",
+          "size": 6224
         },
         {
-          "title": "Wikipedia talk:Categories for discussion/Working",
-          "user": "Staraction",
-          "time": "2026-12-19T23:18:57Z",
-          "size": 13924
+          "title": "File:Smuct-logo.gif",
+          "user": "DeltaQuadBot",
+          "time": "2026-12-20T02:11:25Z",
+          "size": 1062
         },
         {
-          "title": "Jeremy Grable",
-          "user": "Ernsanchez00",
-          "time": "2026-12-19T23:18:57Z",
-          "size": 3874
+          "title": "Blue Cat Records",
+          "user": "RevelationDirect",
+          "time": "2026-12-20T02:11:24Z",
+          "size": 4610
         },
         {
-          "title": "Rahab",
-          "user": "~2026-65886-99",
-          "time": "2026-12-19T23:18:57Z",
-          "size": 20255
+          "title": "User:Zackmann08/todo",
+          "user": "Zackmann08",
+          "time": "2026-12-20T02:11:24Z",
+          "size": 5936
         },
         {
-          "title": "User:ClueBot III/Detailed Indices/User talk:Thebiguglyalien/Archive 15",
-          "user": "ClueBot III",
-          "time": "2026-12-19T23:18:57Z",
-          "size": 12702
+          "title": "Wikipedia:Requested moves/Current discussions (table)",
+          "user": "RMCD bot",
+          "time": "2026-12-20T02:11:23Z",
+          "size": 90749
         },
         {
-          "title": "Greece women's national football team results (2010–2019)",
-          "user": "TheBeanMan123",
-          "time": "2026-12-19T23:18:56Z",
-          "size": 47615
+          "title": "Draft:Ministry of Culture, Youth and Sports (Upper Nile State)",
+          "user": "Bearcat",
+          "time": "2026-12-20T02:11:23Z",
+          "size": 1607
         },
         {
-          "title": "Yulin Prefecture",
-          "user": "ZackBot",
-          "time": "2026-12-19T23:18:56Z",
-          "size": 2666
+          "title": "Talk:Zionist as a pejorative",
+          "user": "NewBorders",
+          "time": "2026-12-20T02:11:22Z",
+          "size": 101974
         },
         {
-          "title": "Younes Idder",
-          "user": "Fan2football",
-          "time": "2026-12-19T23:18:56Z",
-          "size": 3418
+          "title": "Wikipedia:Dashboard/Requested moves",
+          "user": "RMCD bot",
+          "time": "2026-12-20T02:11:22Z",
+          "size": 49984
         },
         {
-          "title": "Wan'an Prefecture",
-          "user": "ZackBot",
-          "time": "2026-12-19T23:18:55Z",
-          "size": 3964
+          "title": "Grosvenor Gallery Exhibition of 1883",
+          "user": "Lord Cornwallis",
+          "time": "2026-12-20T02:11:22Z",
+          "size": 5981
         },
         {
-          "title": "User:Ayanami San/sandbox",
-          "user": "Paine Ellsworth",
-          "time": "2026-12-19T23:18:55Z",
-          "size": 8276
+          "title": "2026 Bangladesh political violence",
+          "user": "Huumas",
+          "time": "2026-12-20T02:11:21Z",
+          "size": 65753
         },
         {
-          "title": "Missa Pange lingua",
-          "user": "MONTENSEM",
-          "time": "2026-12-19T23:18:55Z",
-          "size": 7307
+          "title": "User:Dastan D. Raouf/sandbox",
+          "user": "CSD U6 Bot",
+          "time": "2026-12-20T02:11:21Z",
+          "size": 14753
         },
         {
-          "title": "Lei Prefecture",
-          "user": "ZackBot",
-          "time": "2026-12-19T23:18:53Z",
-          "size": 3259
+          "title": "Wilmington College (Ohio)",
+          "user": "MoviesandTelevisionFan",
+          "time": "2026-12-20T02:11:21Z",
+          "size": 23141
         }
       ],
       "sparkline": [
         0,
         1,
-        1,
-        0,
-        1,
+        9,
+        10,
+        3,
+        2,
+        9,
         13,
+        6,
         1,
+        4,
+        6,
+        89,
+        2,
         100,
-        1,
-        5,
-        1,
-        8,
-        5,
-        18,
-        1,
-        1,
-        1,
-        3,
-        3,
-        1
+        49,
+        6,
+        64,
+        14,
+        23
       ],
       "dream": null
     },
@@ -3462,91 +3464,91 @@
       "count": 12,
       "stories": [
         {
-          "title": "Don't Pay Claude API Rates",
+          "title": "Don't pay Claude API rates",
           "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "score": 95,
-          "comments": 26
+          "score": 420,
+          "comments": 208
         },
         {
-          "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
           "url": "",
-          "score": 899,
-          "comments": 309
+          "score": 1097,
+          "comments": 366
         },
         {
           "title": "What code looks like when you're blind",
           "url": "https://quin.fyi/posts/what-code-looks-like.html",
-          "score": 133,
-          "comments": 17
-        },
-        {
-          "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-          "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-          "score": 47,
-          "comments": 0
+          "score": 215,
+          "comments": 35
         },
         {
           "title": "City Wikis could make the internet kinda fun again",
           "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-          "score": 101,
-          "comments": 30
+          "score": 171,
+          "comments": 55
         },
         {
           "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
           "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-          "score": 117,
-          "comments": 55
+          "score": 202,
+          "comments": 108
         },
         {
           "title": "Notes from atop the A.I. summit",
           "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-          "score": 75,
-          "comments": 31
+          "score": 148,
+          "comments": 83
+        },
+        {
+          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+          "score": 25,
+          "comments": 6
         },
         {
           "title": "FLAME: Modified LAME MP3 encoder",
           "url": "https://github.com/marcoarment/flame",
-          "score": 73,
-          "comments": 23
+          "score": 124,
+          "comments": 47
         },
         {
-          "title": "Brilliant computer chip Diné weaving",
-          "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-          "score": 112,
-          "comments": 15
+          "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+          "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+          "score": 69,
+          "comments": 4
         },
         {
           "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
           "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "score": 1811,
-          "comments": 665
+          "score": 2043,
+          "comments": 719
         },
         {
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-          "url": "https://github.com/the-shop/mitnc",
-          "score": 1535,
-          "comments": 390
+          "title": "Brilliant computer chip Diné weaving",
+          "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+          "score": 135,
+          "comments": 19
         },
         {
-          "title": "1Password to stop using Linux devices after fake job interview led to breach",
-          "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-          "score": 219,
-          "comments": 207
+          "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+          "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+          "score": 7,
+          "comments": 1
         }
       ],
       "sparkline": [
-        3,
-        48,
-        5,
-        0,
-        3,
-        4,
-        2,
+        20,
+        54,
+        10,
+        8,
+        10,
+        7,
         1,
-        4,
+        6,
+        3,
         100,
-        84,
-        10
+        6,
+        0
       ],
       "dream": null
     },
@@ -3558,70 +3560,70 @@
       "repos": [
         {
           "name": "codecrafters-io/build-your-own-x",
-          "stars": 570055,
+          "stars": 570064,
           "lang": "Markdown",
           "desc": "Master programming by recreating your favorite technologies from scratch.",
           "url": "https://github.com/codecrafters-io/build-your-own-x"
         },
         {
           "name": "sindresorhus/awesome",
-          "stars": 555273,
+          "stars": 555330,
           "lang": null,
           "desc": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are t",
           "url": "https://github.com/sindresorhus/awesome"
         },
         {
           "name": "public-apis/public-apis",
-          "stars": 505524,
+          "stars": 505534,
           "lang": "Python",
           "desc": "A collective list of free APIs",
           "url": "https://github.com/public-apis/public-apis"
         },
         {
           "name": "morluto/rea",
-          "stars": 504784,
+          "stars": 504851,
           "lang": "TypeScript",
           "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior d",
           "url": "https://github.com/morluto/rea"
         },
         {
           "name": "freeCodeCamp/freeCodeCamp",
-          "stars": 460395,
+          "stars": 460398,
           "lang": "TypeScript",
           "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,",
           "url": "https://github.com/freeCodeCamp/freeCodeCamp"
         },
         {
           "name": "EbookFoundation/free-programming-books",
-          "stars": 403996,
+          "stars": 404001,
           "lang": "Python",
           "desc": ":books: Freely available programming books",
           "url": "https://github.com/EbookFoundation/free-programming-books"
         },
         {
           "name": "openclaw/openclaw",
-          "stars": 396471,
+          "stars": 396475,
           "lang": "TypeScript",
           "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
           "url": "https://github.com/openclaw/openclaw"
         },
         {
           "name": "donnemartin/system-design-primer",
-          "stars": 380817,
+          "stars": 380823,
           "lang": "Python",
           "desc": "Learn how to design large-scale systems. Prep for the system design interview.  ",
           "url": "https://github.com/donnemartin/system-design-primer"
         },
         {
           "name": "nilbuild/developer-roadmap",
-          "stars": 374141,
+          "stars": 374150,
           "lang": "TypeScript",
           "desc": "Interactive roadmaps, guides and other educational content to help developers gr",
           "url": "https://github.com/nilbuild/developer-roadmap"
         },
         {
           "name": "jwasham/coding-interview-university",
-          "stars": 365880,
+          "stars": 365884,
           "lang": null,
           "desc": "A complete computer science study plan to become a software engineer.",
           "url": "https://github.com/jwasham/coding-interview-university"
@@ -3649,8 +3651,8 @@
   },
   "dream_summary": {
     "analyzed": 6,
-    "extraction": 5,
-    "natural": 1,
+    "extraction": 4,
+    "natural": 2,
     "threshold": 0
   }
 }
