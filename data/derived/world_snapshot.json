@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T08:37:47.426539+00:00",
+  "generated_at": "2026-12-20T15:06:32.863332+00:00",
   "feeds": {
     "earthquakes": {
       "name": "Earthquakes",
       "category": "geophysical",
       "status": "ok",
-      "count": 81,
+      "count": 85,
       "latest": [
         {
           "mag": 5.8,
@@ -22,6 +22,22 @@
           "depth": 10.0,
           "place": "34 km ESE of Erciş, Turkey",
           "time": "2026-12-19T21:36:22.332Z"
+        },
+        {
+          "mag": 5.4,
+          "lat": 45.951,
+          "lon": -27.619,
+          "depth": 10.0,
+          "place": "northern Mid-Atlantic Ridge",
+          "time": "2026-12-20T08:56:45.246Z"
+        },
+        {
+          "mag": 5.2,
+          "lat": -17.6194,
+          "lon": -172.5998,
+          "depth": 10.0,
+          "place": "185 km NE of Neiafu, Tonga",
+          "time": "2026-12-20T13:09:25.881Z"
         },
         {
           "mag": 4.9,
@@ -56,20 +72,28 @@
           "time": "2026-12-20T04:01:03.646Z"
         },
         {
-          "mag": 4.9,
-          "lat": -18.1089,
-          "lon": -177.9005,
-          "depth": 525.171,
-          "place": "294 km E of Levuka, Fiji",
-          "time": "2026-12-19T14:43:33.467Z"
-        },
-        {
           "mag": 4.8,
           "lat": 19.8674,
           "lon": -76.6138,
           "depth": 10.0,
           "place": "43 km S of Guisa, Cuba",
           "time": "2026-12-20T00:32:44.682Z"
+        },
+        {
+          "mag": 4.7,
+          "lat": -5.2479,
+          "lon": 146.3345,
+          "depth": 143.923,
+          "place": "60 km E of Madang, Papua New Guinea",
+          "time": "2026-12-20T10:40:22.785Z"
+        },
+        {
+          "mag": 4.7,
+          "lat": -43.9571,
+          "lon": -16.2558,
+          "depth": 10.0,
+          "place": "southern Mid-Atlantic Ridge",
+          "time": "2026-12-20T09:44:15.524Z"
         },
         {
           "mag": 4.7,
@@ -128,14 +152,6 @@
           "time": "2026-12-19T18:29:59.491Z"
         },
         {
-          "mag": 4.5,
-          "lat": 36.46,
-          "lon": 70.8944,
-          "depth": 210.61,
-          "place": "45 km S of Jurm, Afghanistan",
-          "time": "2026-12-19T14:13:58.751Z"
-        },
-        {
           "mag": 4.4,
           "lat": -24.3063,
           "lon": -67.3824,
@@ -168,14 +184,6 @@
           "time": "2026-12-20T06:57:56.930Z"
         },
         {
-          "mag": 4.3,
-          "lat": -5.5269,
-          "lon": 147.0957,
-          "depth": 183.341,
-          "place": "132 km N of Lae, Papua New Guinea",
-          "time": "2026-12-19T14:39:20.993Z"
-        },
-        {
           "mag": 4.2,
           "lat": 36.3339,
           "lon": 29.2311,
@@ -192,14 +200,6 @@
           "time": "2026-12-19T19:28:57.656Z"
         },
         {
-          "mag": 4.2,
-          "lat": -32.2451,
-          "lon": -71.8391,
-          "depth": 35.453,
-          "place": "61 km WNW of La Ligua, Chile",
-          "time": "2026-12-19T14:38:21.762Z"
-        },
-        {
           "mag": 3.9,
           "lat": 51.64,
           "lon": 179.195,
@@ -210,6 +210,28 @@
       ],
       "max_mag": 5.8,
       "sparkline": [
+        76,
+        8,
+        7,
+        5,
+        68,
+        71,
+        16,
+        76,
+        37,
+        66,
+        45,
+        63,
+        3,
+        0,
+        0,
+        100,
+        5,
+        74,
+        8,
+        3,
+        34,
+        16,
         8,
         5,
         8,
@@ -237,132 +259,108 @@
         0,
         48,
         13,
-        18,
-        76,
-        61,
-        58,
-        66,
-        16,
-        11,
-        13,
-        13,
-        1,
-        9,
-        15,
-        32,
-        41,
-        16,
-        0,
-        13,
-        4,
-        12,
-        5,
-        27,
-        24,
-        7
+        18
       ],
       "dream": {
-        "D": 0.3046,
-        "lambda_q": 0.04,
-        "r2": 0.8727,
-        "regime": "NATURAL",
-        "verdict": "S2_TIES",
-        "delta_aicc": 1.85,
-        "best_alt": "POWER",
+        "D": 9.8183,
+        "lambda_q": 0.0,
+        "r2": 0.8971,
+        "regime": "EXTRACTION",
+        "verdict": "S2_LOSES",
+        "delta_aicc": 2.75,
+        "best_alt": "EXP",
         "model_aicc": {
-          "S2": -91.7,
-          "EXP": -93.4,
-          "POWER": -93.5
+          "S2": -102.3,
+          "EXP": -105.1,
+          "POWER": -104.4
         },
         "retention_curve": [
           1.0,
-          -0.0073,
-          0.1618,
-          0.1253,
-          -0.0496,
-          0.0656,
-          0.0259,
-          -0.0551,
-          0.071,
-          -0.1605,
-          0.1014,
-          0.0917,
-          -0.0959,
-          -0.0826,
-          -0.1484,
-          -0.0623,
-          0.017,
-          0.0236,
-          -0.0503,
-          -0.031
+          -0.0994,
+          0.0596,
+          0.0928,
+          0.022,
+          0.147,
+          -0.0546,
+          -0.0092,
+          -0.0162,
+          -0.0236,
+          -0.0136,
+          -0.004,
+          -0.0643,
+          -0.1457,
+          -0.1351,
+          -0.1206,
+          0.0035,
+          -0.0123,
+          -0.0702,
+          0.0017,
+          0.0362
         ],
         "fit_curve": [
-          0.9613,
-          0.1372,
-          0.086,
-          0.0623,
-          0.0483,
-          0.039,
-          0.0324,
-          0.0275,
-          0.0237,
-          0.0207,
-          0.0182,
-          0.0162,
-          0.0145,
-          0.0131,
-          0.0118,
-          0.0108,
-          0.0098,
-          0.009,
-          0.0083,
-          0.0077,
-          0.0071,
-          0.0066,
-          0.0061,
-          0.0057,
-          0.0054,
-          0.005,
-          0.0047,
-          0.0044,
-          0.0042,
-          0.0039,
-          0.0037,
-          0.0035,
-          0.0033,
-          0.0031,
-          0.003,
-          0.0028,
-          0.0027,
-          0.0026,
-          0.0024,
-          0.0023,
-          0.0022,
-          0.0021,
-          0.002,
-          0.0019,
-          0.0019,
-          0.0018,
-          0.0017,
-          0.0016,
-          0.0016,
-          0.0015
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
         ],
-        "n_points": 20,
-        "model_note": "S2 ties POWER (delta=1.8)"
+        "n_points": 21,
+        "model_note": "S2 loses to EXP (delta=2.7)"
       }
     },
     "space_weather": {
       "name": "Space Weather (Kp)",
       "category": "space",
       "status": "ok",
-      "current": 1.0,
+      "current": 0.67,
       "unit": "Kp",
-      "count": 58,
+      "count": 61,
       "sparkline": [
-        70,
-        70,
-        60,
         60,
         50,
         70,
@@ -409,90 +407,94 @@
         50,
         30,
         40,
-        20
+        20,
+        30,
+        0,
+        10
       ],
       "dream": {
-        "D": 1.1107,
-        "lambda_q": 4.35,
-        "r2": 0.9206,
+        "D": 1.0376,
+        "lambda_q": 4.26,
+        "r2": 0.932,
         "regime": "EXTRACTION",
         "verdict": "S2_LOSES",
-        "delta_aicc": 3.06,
+        "delta_aicc": 3.14,
         "best_alt": "EXP",
         "model_aicc": {
-          "S2": -60.4,
-          "EXP": -63.4,
-          "POWER": -37.6
+          "S2": -68.6,
+          "EXP": -71.8,
+          "POWER": -41.9
         },
         "retention_curve": [
           1.0,
-          0.6149,
-          0.6316,
-          0.4986,
-          0.4365,
-          0.3093,
-          0.2529,
-          0.1283,
-          0.1674,
-          0.1331,
-          0.1309,
-          -0.0549,
-          0.0405,
-          -0.1907
+          0.6176,
+          0.6217,
+          0.4874,
+          0.4227,
+          0.2974,
+          0.2595,
+          0.1581,
+          0.1589,
+          0.1316,
+          0.1607,
+          -0.0078,
+          0.0873,
+          -0.1407,
+          -0.0976
         ],
         "fit_curve": [
           1.0,
-          0.9563,
-          0.908,
-          0.8594,
-          0.8118,
-          0.7656,
-          0.721,
-          0.6783,
-          0.6374,
-          0.5986,
-          0.5616,
-          0.5266,
-          0.4934,
-          0.462,
-          0.4324,
-          0.4045,
-          0.3782,
-          0.3534,
-          0.3301,
-          0.3082,
-          0.2877,
-          0.2684,
-          0.2503,
-          0.2334,
-          0.2175,
-          0.2026,
-          0.1887,
-          0.1757,
-          0.1636,
-          0.1522,
-          0.1416,
-          0.1317,
-          0.1225,
-          0.1138,
-          0.1058,
-          0.0983,
-          0.0913,
-          0.0848,
-          0.0787,
-          0.0731,
-          0.0678,
-          0.0629,
-          0.0584,
-          0.0542,
-          0.0502,
-          0.0466,
-          0.0432,
-          0.04,
-          0.0371,
-          0.0344
+          0.9413,
+          0.8831,
+          0.8276,
+          0.7748,
+          0.725,
+          0.678,
+          0.6338,
+          0.5923,
+          0.5533,
+          0.5168,
+          0.4825,
+          0.4504,
+          0.4203,
+          0.3922,
+          0.3659,
+          0.3413,
+          0.3183,
+          0.2968,
+          0.2767,
+          0.2579,
+          0.2404,
+          0.224,
+          0.2088,
+          0.1945,
+          0.1812,
+          0.1688,
+          0.1572,
+          0.1464,
+          0.1363,
+          0.127,
+          0.1182,
+          0.11,
+          0.1024,
+          0.0954,
+          0.0888,
+          0.0826,
+          0.0769,
+          0.0715,
+          0.0666,
+          0.0619,
+          0.0576,
+          0.0536,
+          0.0499,
+          0.0464,
+          0.0431,
+          0.0401,
+          0.0373,
+          0.0347,
+          0.0323
         ],
-        "n_points": 14,
+        "n_points": 15,
         "model_note": "S2 loses to EXP (delta=3.1)"
       }
     },
@@ -2715,167 +2717,177 @@
       "name": "Flights",
       "category": "aviation",
       "status": "ok",
-      "count": 6291,
+      "count": 11125,
       "bands": {
-        "N Hemisphere": 4933,
-        "S Hemisphere": 370,
-        "Tropics": 926
+        "N Hemisphere": 9890,
+        "S Hemisphere": 182,
+        "Tropics": 983
       },
       "top_origins": [
         [
           "United States",
-          971
-        ],
-        [
-          "China",
-          405
+          5627
         ],
         [
           "United Kingdom",
-          371
+          436
         ],
         [
-          "Ireland",
-          324
+          "Canada",
+          396
         ],
         [
           "Turkey",
-          291
-        ],
-        [
-          "Malta",
-          242
-        ],
-        [
-          "India",
-          241
-        ],
-        [
-          "Australia",
-          241
+          327
         ],
         [
           "Germany",
-          232
+          310
         ],
         [
-          "Japan",
-          181
+          "Ireland",
+          301
+        ],
+        [
+          "China",
+          284
+        ],
+        [
+          "Malta",
+          266
+        ],
+        [
+          "India",
+          218
+        ],
+        [
+          "United Arab Emirates",
+          194
         ]
       ],
       "sparkline": [
-        96,
-        83,
-        29,
-        65,
-        20,
-        72,
-        55,
-        33,
-        76,
-        66,
-        90,
-        77,
-        0,
-        88,
-        76,
-        11,
-        82,
-        90,
-        85,
-        72,
-        98,
-        88,
-        3,
-        90,
-        2,
-        100,
-        89,
-        96,
-        83,
-        77,
-        90,
-        85,
-        80,
-        1,
-        85,
-        13,
-        98,
-        80,
-        14,
-        96,
-        67,
-        21,
-        1,
-        83,
-        80,
-        88,
-        93,
-        98,
         70,
-        90
+        11,
+        95,
+        95,
+        4,
+        86,
+        100,
+        39,
+        55,
+        85,
+        80,
+        60,
+        75,
+        1,
+        95,
+        23,
+        9,
+        85,
+        6,
+        80,
+        13,
+        49,
+        87,
+        85,
+        60,
+        19,
+        90,
+        61,
+        8,
+        69,
+        8,
+        31,
+        83,
+        95,
+        18,
+        90,
+        65,
+        95,
+        28,
+        80,
+        78,
+        85,
+        3,
+        15,
+        8,
+        95,
+        1,
+        100,
+        20,
+        0
       ],
       "dream": {
-        "D": 0.2064,
+        "D": 0.1986,
         "lambda_q": 0.0,
-        "r2": 0.9839,
+        "r2": 0.9886,
         "regime": "NATURAL",
-        "verdict": "S2_LOSES",
-        "delta_aicc": 6.36,
+        "verdict": "S2_TIES",
+        "delta_aicc": 0.28,
         "best_alt": "POWER",
         "model_aicc": {
-          "S2": -867.1,
-          "EXP": -867.6,
-          "POWER": -873.4
+          "S2": -902.3,
+          "EXP": -895.5,
+          "POWER": -902.6
         },
         "retention_curve": [
           1.0,
-          0.0014,
-          0.0053,
-          0.0095,
-          0.0369,
-          -0.0074,
-          0.0083,
-          0.0278,
-          0.0059,
-          -0.0253,
-          -0.0014,
-          0.0201,
-          0.0051,
-          0.0004,
-          0.0066,
-          -0.0062,
-          -0.0039,
-          0.0117,
-          0.0089,
-          0.0156,
-          0.009,
-          0.0363,
-          -0.0063,
-          -0.0197,
-          0.0163,
-          0.0145,
-          0.0032,
-          -0.012,
-          0.003,
-          -0.0109
+          0.0216,
+          0.0178,
+          0.0195,
+          0.0049,
+          0.0036,
+          0.0003,
+          0.0025,
+          0.014,
+          -0.0088,
+          0.001,
+          -0.0159,
+          0.0107,
+          -0.0211,
+          0.0088,
+          0.0034,
+          0.0161,
+          0.008,
+          0.0116,
+          -0.0165,
+          -0.007,
+          0.0073,
+          -0.0021,
+          0.005,
+          0.001,
+          -0.0204,
+          0.0256,
+          -0.0114,
+          0.0067,
+          -0.0027
         ],
         "fit_curve": [
-          0.7864,
-          0.0081,
-          0.0039,
-          0.0024,
-          0.0017,
-          0.0012,
+          0.776,
+          0.0107,
+          0.0055,
+          0.0035,
+          0.0025,
+          0.0019,
+          0.0015,
+          0.0013,
+          0.0011,
           0.0009,
           0.0008,
+          0.0007,
           0.0006,
+          0.0005,
           0.0005,
           0.0004,
           0.0004,
           0.0003,
           0.0003,
           0.0003,
+          0.0003,
+          0.0002,
+          0.0002,
+          0.0002,
+          0.0002,
           0.0002,
           0.0002,
           0.0002,
@@ -2895,25 +2907,15 @@
           0.0001,
           0.0001,
           0.0001,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001,
+          0.0001
         ],
         "n_points": 100,
-        "model_note": "S2 loses to POWER (delta=6.4)"
+        "model_note": "S2 ties POWER (delta=0.3)"
       }
     },
     "news": {
@@ -2923,9 +2925,21 @@
       "count": 20,
       "articles": [
         {
-          "title": "Dozens injured as Israel anti-government protests turn violent",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "date": "Sun, 20 Dec 2026 14:38:23 GMT",
+          "source": "BBC"
+        },
+        {
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "date": "Sun, 20 Dec 2026 14:42:11 GMT",
+          "source": "BBC"
+        },
+        {
+          "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
           "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "date": "Sun, 20 Dec 2026 05:48:41 GMT",
+          "date": "Sun, 20 Dec 2026 11:14:22 GMT",
           "source": "BBC"
         },
         {
@@ -2935,9 +2949,27 @@
           "source": "BBC"
         },
         {
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+          "date": "Sun, 20 Dec 2026 13:11:23 GMT",
+          "source": "BBC"
+        },
+        {
           "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
           "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
           "date": "Sun, 20 Dec 2026 05:26:43 GMT",
+          "source": "BBC"
+        },
+        {
+          "title": "Iran bans sale of GTA 6 over violence and nudity",
+          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+          "date": "Sun, 20 Dec 2026 09:37:08 GMT",
+          "source": "BBC"
+        },
+        {
+          "title": "Jordan executes three men over deadly church shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+          "date": "Sun, 20 Dec 2026 11:32:25 GMT",
           "source": "BBC"
         },
         {
@@ -2953,93 +2985,63 @@
           "source": "BBC"
         },
         {
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "date": "Sat, 19 Dec 2026 17:22:40 GMT",
-          "source": "BBC"
-        },
-        {
-          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-          "date": "Sat, 19 Dec 2026 15:59:59 GMT",
-          "source": "BBC"
-        },
-        {
-          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-          "date": "Sat, 19 Dec 2026 19:07:20 GMT",
-          "source": "BBC"
-        },
-        {
-          "title": "US says thousands of Somali refugees could be deported",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-          "date": "Sat, 19 Dec 2026 07:27:23 GMT",
-          "source": "BBC"
-        },
-        {
-          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "date": "Sat, 19 Dec 2026 04:47:47 GMT",
-          "source": "BBC"
-        },
-        {
-          "title": "British universities can no longer take international students for granted",
-          "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
-          "date": "Sun, 20 Dec 2026 07:47:06 +0000",
+          "title": "Fire kills furniture factory workers in India",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 14:04:24 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
-          "url": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss",
-          "date": "Sun, 20 Dec 2026 07:43:34 +0000",
+          "title": "US border security chief vows to ramp up ICE arrests next year",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 13:35:36 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
-          "url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
-          "date": "Sun, 20 Dec 2026 06:59:54 +0000",
+          "title": "Arsenal vs Manchester United LIVE: Premier League",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 13:24:25 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Africa is not poor, but much of its wealth goes uncounted",
-          "url": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
-          "date": "Sun, 20 Dec 2026 06:58:01 +0000",
+          "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+          "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 13:13:48 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Mexico’s Zapatistas join march for the country’s disappeared",
-          "url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
-          "date": "Sun, 20 Dec 2026 06:57:25 +0000",
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 13:05:44 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Heavy rain triggers powerful mudslide in Ecuador",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
-          "date": "Sun, 20 Dec 2026 06:26:42 +0000",
+          "title": "India cricket board says funds recovered after bank cyberattack",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 13:01:20 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
-          "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
-          "date": "Sun, 20 Dec 2026 05:44:55 +0000",
+          "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+          "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 12:46:41 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
-          "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
-          "date": "Sun, 20 Dec 2026 05:17:46 +0000",
+          "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+          "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 12:33:11 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "US strike on alleged drug boat in Caribbean kills four",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-          "date": "Sun, 20 Dec 2026 04:32:33 +0000",
+          "title": "Algerian goalkeeper praised for helping collapsed opponent",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 12:31:29 +0000",
           "source": "Al Jazeera"
         },
         {
-          "title": "Australia’s Department of Home Affairs hit by cyberattack",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-          "date": "Sun, 20 Dec 2026 03:55:02 +0000",
+          "title": "How severe is Iran’s energy crisis as winter sets in?",
+          "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+          "date": "Sun, 20 Dec 2026 12:08:06 +0000",
           "source": "Al Jazeera"
         }
       ]
@@ -3051,18 +3053,18 @@
       "cities": [
         {
           "city": "New York",
-          "temp": -1,
-          "wind": 7,
-          "humidity": 67,
+          "temp": 1,
+          "wind": 9,
+          "humidity": 56,
           "precip": 0.0,
           "lat": 40.71,
           "lon": -74.01
         },
         {
           "city": "London",
-          "temp": 7,
+          "temp": 8,
           "wind": 16,
-          "humidity": 92,
+          "humidity": 82,
           "precip": 0.0,
           "lat": 51.51,
           "lon": -0.13
@@ -3070,98 +3072,98 @@
         {
           "city": "Tokyo",
           "temp": 1,
-          "wind": 5,
-          "humidity": 98,
-          "precip": 0.38,
+          "wind": 7,
+          "humidity": 96,
+          "precip": 0.25,
           "lat": 35.68,
           "lon": 139.69
         },
         {
           "city": "Moscow",
           "temp": 0,
-          "wind": 6,
+          "wind": 7,
           "humidity": 97,
-          "precip": 0.03,
+          "precip": 0.0,
           "lat": 55.76,
           "lon": 37.62
         },
         {
           "city": "Beijing",
-          "temp": -2,
-          "wind": 6,
-          "humidity": 44,
+          "temp": -5,
+          "wind": 2,
+          "humidity": 54,
           "precip": 0.0,
           "lat": 39.9,
           "lon": 116.4
         },
         {
           "city": "Mumbai",
-          "temp": 33,
-          "wind": 6,
-          "humidity": 29,
+          "temp": 26,
+          "wind": 10,
+          "humidity": 70,
           "precip": 0.0,
           "lat": 19.08,
           "lon": 72.88
         },
         {
           "city": "Sao Paulo",
-          "temp": 21,
-          "wind": 7,
-          "humidity": 91,
+          "temp": 28,
+          "wind": 18,
+          "humidity": 58,
           "precip": 0.0,
           "lat": -23.55,
           "lon": -46.63
         },
         {
           "city": "Sydney",
-          "temp": 21,
-          "wind": 12,
-          "humidity": 67,
+          "temp": 17,
+          "wind": 6,
+          "humidity": 87,
           "precip": 0.0,
           "lat": -33.87,
           "lon": 151.21
         },
         {
           "city": "Cairo",
-          "temp": 15,
-          "wind": 8,
-          "humidity": 59,
+          "temp": 20,
+          "wind": 6,
+          "humidity": 42,
           "precip": 0.0,
           "lat": 30.04,
           "lon": 31.24
         },
         {
           "city": "Lagos",
-          "temp": 28,
-          "wind": 2,
-          "humidity": 70,
+          "temp": 30,
+          "wind": 10,
+          "humidity": 58,
           "precip": 0.0,
           "lat": 6.52,
           "lon": 3.38
         },
         {
           "city": "Dubai",
-          "temp": 22,
-          "wind": 16,
-          "humidity": 39,
+          "temp": 21,
+          "wind": 10,
+          "humidity": 42,
           "precip": 0.0,
           "lat": 25.2,
           "lon": 55.27
         },
         {
           "city": "Singapore",
-          "temp": 26,
+          "temp": 25,
           "wind": 6,
-          "humidity": 93,
-          "precip": 0.38,
+          "humidity": 100,
+          "precip": 0.15,
           "lat": 1.35,
           "lon": 103.82
         },
         {
           "city": "Berlin",
-          "temp": 4,
-          "wind": 10,
-          "humidity": 85,
+          "temp": 6,
+          "wind": 6,
+          "humidity": 82,
           "precip": 0.0,
           "lat": 52.52,
           "lon": 13.4
@@ -3169,8 +3171,8 @@
         {
           "city": "Paris",
           "temp": 9,
-          "wind": 12,
-          "humidity": 85,
+          "wind": 18,
+          "humidity": 88,
           "precip": 0.0,
           "lat": 48.85,
           "lon": 2.35
@@ -3178,29 +3180,29 @@
         {
           "city": "Istanbul",
           "temp": 14,
-          "wind": 20,
-          "humidity": 67,
+          "wind": 14,
+          "humidity": 72,
           "precip": 0.0,
           "lat": 41.01,
           "lon": 28.98
         }
       ],
       "sparkline": [
-        3,
-        26,
-        9,
-        6,
-        0,
-        100,
-        66,
-        66,
-        49,
-        86,
-        69,
-        80,
         17,
+        37,
+        17,
+        14,
+        0,
+        89,
+        94,
+        63,
+        71,
+        100,
+        74,
+        86,
         31,
-        46
+        40,
+        54
       ],
       "dream": {
         "D": 1.4274,
@@ -3314,147 +3316,147 @@
       "count": 30,
       "edits": [
         {
-          "title": "Just for Laughs Gags",
-          "user": "~2026-58863-62",
-          "time": "2026-12-20T08:37:56Z",
-          "size": 14931
+          "title": "User:Aedis1/Art1659",
+          "user": "Aedis1",
+          "time": "2026-12-20T15:06:41Z",
+          "size": 1938
         },
         {
-          "title": "Shaalin Zoya",
-          "user": "CommonsDelinker",
-          "time": "2026-12-20T08:37:52Z",
-          "size": 10166
+          "title": "User talk:Selvasivagurunathan m",
+          "user": "JavaHurricane",
+          "time": "2026-12-20T15:06:40Z",
+          "size": 20017
         },
         {
-          "title": "Grand Slam Australia (2026)",
-          "user": "Canbrii",
-          "time": "2026-12-20T08:37:51Z",
-          "size": 11558
+          "title": "Argillic",
+          "user": "Jancabinet",
+          "time": "2026-12-20T15:06:39Z",
+          "size": 14571
         },
         {
-          "title": "Marques Ackerman",
-          "user": "Peter Williams 2001",
-          "time": "2026-12-20T08:37:51Z",
-          "size": 11703
+          "title": "User:Immortalhand",
+          "user": "Zinnober9",
+          "time": "2026-12-20T15:06:39Z",
+          "size": 5468
         },
         {
-          "title": "Anju Kurian",
-          "user": "CommonsDelinker",
-          "time": "2026-12-20T08:37:48Z",
-          "size": 8124
-        },
-        {
-          "title": "Killing of Jacky Liang",
-          "user": "Secular Humanist 2022",
-          "time": "2026-12-20T08:37:46Z",
-          "size": 98439
-        },
-        {
-          "title": "Mooterdine, Western Australia",
-          "user": "EatingCarBatteries",
-          "time": "2026-12-20T08:37:46Z",
-          "size": 2880
-        },
-        {
-          "title": "Malavika Mohanan",
-          "user": "CommonsDelinker",
-          "time": "2026-12-20T08:37:45Z",
-          "size": 45406
-        },
-        {
-          "title": "User:Jbishal07",
-          "user": "Jbishal07",
-          "time": "2026-12-20T08:37:45Z",
-          "size": 10
-        },
-        {
-          "title": "1814–15 United States House of Representatives elections",
-          "user": "Bluevestman",
-          "time": "2026-12-20T08:37:43Z",
-          "size": 163520
-        },
-        {
-          "title": "John Brumback",
-          "user": "Sarmis500",
-          "time": "2026-12-20T08:37:42Z",
-          "size": 18792
-        },
-        {
-          "title": "Bulgarian Empire (disambiguation)",
-          "user": "Thepharoah17",
-          "time": "2026-12-20T08:37:42Z",
-          "size": 90
-        },
-        {
-          "title": "Malavika Menon",
-          "user": "CommonsDelinker",
-          "time": "2026-12-20T08:37:42Z",
-          "size": 8757
-        },
-        {
-          "title": "Louis-Hippolyte Lafontaine",
-          "user": "Eru719",
-          "time": "2026-12-20T08:37:39Z",
-          "size": 34115
-        },
-        {
-          "title": "Acesur",
-          "user": "CommonsDelinker",
-          "time": "2026-12-20T08:37:39Z",
-          "size": 8713
-        },
-        {
-          "title": "Army of Catalonia (1713–14)",
-          "user": "Filiep",
-          "time": "2026-12-20T08:37:38Z",
-          "size": 9442
-        },
-        {
-          "title": "New Palangdharma Party",
-          "user": "ThaiPoliticalGuy",
-          "time": "2026-12-20T08:37:37Z",
-          "size": 8198
-        },
-        {
-          "title": "Wikipedia:Administrator intervention against vandalism/TB2",
+          "title": "Wikipedia:Administrator intervention against vandalism",
           "user": "HBC AIV helperbot14",
-          "time": "2026-12-20T08:37:36Z",
-          "size": 333
+          "time": "2026-12-20T15:06:38Z",
+          "size": 3033
         },
         {
-          "title": "Line 1 (Seoul Metropolitan Subway)",
-          "user": "ThatNorthLondoner",
-          "time": "2026-12-20T08:37:33Z",
-          "size": 53752
+          "title": "Gianna Apostolski",
+          "user": "Itisnoteasy",
+          "time": "2026-12-20T15:06:38Z",
+          "size": 10138
         },
         {
-          "title": "Physiology",
-          "user": "~2026-58087-27",
-          "time": "2026-12-20T08:37:33Z",
-          "size": 35942
+          "title": "User talk:Clovermoss",
+          "user": "Reidgreg",
+          "time": "2026-12-20T15:06:37Z",
+          "size": 67310
+        },
+        {
+          "title": "Wikipedia talk:WikiProject Health and fitness",
+          "user": "Another Believer",
+          "time": "2026-12-20T15:06:37Z",
+          "size": 4760
+        },
+        {
+          "title": "Wikipedia:Categories for discussion/Log/2026 December 20",
+          "user": "Johnpacklambert",
+          "time": "2026-12-20T15:06:37Z",
+          "size": 13362
+        },
+        {
+          "title": "Hatsune Miku: Project Diva (video game)",
+          "user": "MechaDragonX",
+          "time": "2026-12-20T15:06:36Z",
+          "size": 23828
+        },
+        {
+          "title": "Wikipedia talk:WikiProject Health and fitness/Archive 1",
+          "user": "Another Believer",
+          "time": "2026-12-20T15:06:36Z",
+          "size": 104630
+        },
+        {
+          "title": "2026 Ferris State Bulldogs football team",
+          "user": "Cbl62",
+          "time": "2026-12-20T15:06:35Z",
+          "size": 28017
+        },
+        {
+          "title": "User:Cyberbot I/AfD's requiring attention",
+          "user": "Cyberbot I",
+          "time": "2026-12-20T15:06:35Z",
+          "size": 4709
+        },
+        {
+          "title": "New Jersey Network",
+          "user": "MutYeahAh",
+          "time": "2026-12-20T15:06:34Z",
+          "size": 42572
+        },
+        {
+          "title": "User talk:LeahBOC",
+          "user": "FireflyBot",
+          "time": "2026-12-20T15:06:34Z",
+          "size": 5282
+        },
+        {
+          "title": "User talk:Bushblog",
+          "user": "DBCouper",
+          "time": "2026-12-20T15:06:34Z",
+          "size": 1876
+        },
+        {
+          "title": "Executive Council of the Western Cape",
+          "user": "~2026-65949-34",
+          "time": "2026-12-20T15:06:33Z",
+          "size": 22450
+        },
+        {
+          "title": "User:ABHISHEK SUZAKU/sandbox",
+          "user": "ABHISHEK SUZAKU",
+          "time": "2026-12-20T15:06:33Z",
+          "size": 16239
+        },
+        {
+          "title": "2028 United States Senate election in Kentucky",
+          "user": "Leona10211",
+          "time": "2026-12-20T15:06:33Z",
+          "size": 4734
+        },
+        {
+          "title": "Port Severn, ON",
+          "user": "Nicknme",
+          "time": "2026-12-20T15:06:33Z",
+          "size": 143
         }
       ],
       "sparkline": [
-        9,
-        6,
-        7,
-        7,
-        5,
-        60,
         2,
-        28,
-        0,
+        19,
+        14,
+        5,
+        3,
+        10,
+        64,
+        4,
+        13,
+        23,
         100,
-        11,
-        0,
+        27,
+        4,
+        41,
         5,
+        2,
         21,
-        5,
-        6,
-        5,
-        0,
-        33,
-        22
+        15,
+        4,
+        0
       ],
       "dream": null
     },
@@ -3465,90 +3467,90 @@
       "count": 12,
       "stories": [
         {
-          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "score": 339,
-          "comments": 136
+          "title": "Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
+          "score": 520,
+          "comments": 254
+        },
+        {
+          "title": "Show HN: A web browser for going down rabbit holes",
+          "url": "",
+          "score": 174,
+          "comments": 89
+        },
+        {
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "url": "https://colinhacks.com/essays/typescript-content-mappers",
+          "score": 313,
+          "comments": 82
+        },
+        {
+          "title": "Rome: Rise and Fall – A new C64 strategy game",
+          "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+          "score": 47,
+          "comments": 7
+        },
+        {
+          "title": "We Still Need to Memorise",
+          "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+          "score": 134,
+          "comments": 55
+        },
+        {
+          "title": "40C3 – Schedule Calendar",
+          "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+          "score": 80,
+          "comments": 4
+        },
+        {
+          "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+          "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+          "score": 24,
+          "comments": 1
+        },
+        {
+          "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+          "url": "https://mightycamera.com/pro",
+          "score": 76,
+          "comments": 17
+        },
+        {
+          "title": "Great Stalacpipe Organ",
+          "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+          "score": 43,
+          "comments": 7
         },
         {
           "title": "The reconstructed Simula 1986 standard is now available",
           "url": "",
-          "score": 37,
-          "comments": 0
+          "score": 114,
+          "comments": 12
         },
         {
-          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+          "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+          "score": 246,
+          "comments": 137
+        },
+        {
+          "title": "Future of AI",
           "url": "",
-          "score": 1425,
-          "comments": 445
-        },
-        {
-          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-          "score": 240,
-          "comments": 196
-        },
-        {
-          "title": "Don't pay Claude API rates",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "score": 731,
-          "comments": 335
-        },
-        {
-          "title": "AMD's Venice SoC: Navigating the Data Canals",
-          "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-          "score": 55,
-          "comments": 9
-        },
-        {
-          "title": "What code looks like when you're blind",
-          "url": "https://quin.fyi/posts/what-code-looks-like.html",
-          "score": 341,
-          "comments": 41
-        },
-        {
-          "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-          "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-          "score": 315,
-          "comments": 154
-        },
-        {
-          "title": "City Wikis could make the internet kinda fun again",
-          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-          "score": 264,
-          "comments": 85
-        },
-        {
-          "title": "Notes from atop the A.I. summit",
-          "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-          "score": 268,
-          "comments": 155
-        },
-        {
-          "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-          "url": "https://github.com/gianklug/esp-dect",
-          "score": 66,
-          "comments": 11
-        },
-        {
-          "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-          "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
-          "score": 32,
-          "comments": 1
+          "score": 14,
+          "comments": 17
         }
       ],
       "sparkline": [
-        22,
-        0,
         100,
-        15,
-        50,
+        32,
+        59,
+        7,
+        24,
+        13,
         2,
-        22,
+        12,
+        6,
         20,
-        17,
-        17,
-        2,
+        46,
         0
       ],
       "dream": null
@@ -3561,70 +3563,70 @@
       "repos": [
         {
           "name": "codecrafters-io/build-your-own-x",
-          "stars": 570085,
+          "stars": 570129,
           "lang": "Markdown",
           "desc": "Master programming by recreating your favorite technologies from scratch.",
           "url": "https://github.com/codecrafters-io/build-your-own-x"
         },
         {
           "name": "sindresorhus/awesome",
-          "stars": 555453,
+          "stars": 555625,
           "lang": null,
           "desc": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are t",
           "url": "https://github.com/sindresorhus/awesome"
         },
         {
           "name": "public-apis/public-apis",
-          "stars": 505563,
+          "stars": 505621,
           "lang": "Python",
           "desc": "A collective list of free APIs",
           "url": "https://github.com/public-apis/public-apis"
         },
         {
           "name": "morluto/rea",
-          "stars": 505070,
+          "stars": 505343,
           "lang": "TypeScript",
           "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior d",
           "url": "https://github.com/morluto/rea"
         },
         {
           "name": "freeCodeCamp/freeCodeCamp",
-          "stars": 460406,
+          "stars": 460421,
           "lang": "TypeScript",
           "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming,",
           "url": "https://github.com/freeCodeCamp/freeCodeCamp"
         },
         {
           "name": "EbookFoundation/free-programming-books",
-          "stars": 404010,
+          "stars": 404021,
           "lang": "Python",
           "desc": ":books: Freely available programming books",
           "url": "https://github.com/EbookFoundation/free-programming-books"
         },
         {
           "name": "openclaw/openclaw",
-          "stars": 396485,
+          "stars": 396515,
           "lang": "TypeScript",
           "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
           "url": "https://github.com/openclaw/openclaw"
         },
         {
           "name": "donnemartin/system-design-primer",
-          "stars": 380845,
+          "stars": 380871,
           "lang": "Python",
           "desc": "Learn how to design large-scale systems. Prep for the system design interview.  ",
           "url": "https://github.com/donnemartin/system-design-primer"
         },
         {
           "name": "nilbuild/developer-roadmap",
-          "stars": 374166,
+          "stars": 374182,
           "lang": "TypeScript",
           "desc": "Interactive roadmaps, guides and other educational content to help developers gr",
           "url": "https://github.com/nilbuild/developer-roadmap"
         },
         {
           "name": "jwasham/coding-interview-university",
-          "stars": 365890,
+          "stars": 365895,
           "lang": null,
           "desc": "A complete computer science study plan to become a software engineer.",
           "url": "https://github.com/jwasham/coding-interview-university"
@@ -3652,8 +3654,8 @@
   },
   "dream_summary": {
     "analyzed": 6,
-    "extraction": 4,
-    "natural": 2,
+    "extraction": 5,
+    "natural": 1,
     "threshold": 0
   }
 }
